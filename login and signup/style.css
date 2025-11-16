@@ -1,0 +1,50 @@
+
+    
+
+
+    /* Box k  desgn */
+    .containerhy {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(10, 13, 11, 0.7);    /*box ka background-color: ;*/
+      padding: 20px 30px;
+      border-radius: 20px;
+      text-align: center;
+      color: rgb(208, 225, 217);
+      box-shadow: 0 4px 15px rgba(5, 123, 80, 0.5);
+      
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #15b068;
+      color: black;
+      padding: 13px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #13ea78;
+    }
+
+    #result {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 18px;
+    } 
+
+    .btns{
+text-align: center;
+    }

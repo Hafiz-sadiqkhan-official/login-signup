@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="containerhy">
+  <h2>Palindrome Checker </h2>
+  <input type="text" id="wordchecko" placeholder=" yaha palindrome chek kae sakte ho">
+  <button onclick="checkPalindrome()">Check</button>
+  <p id="result"></p>
+</div>
+    <script>
+// Check if user is logged in
+// if (localStorage.getItem("isLoggedIn") !== "true") {
+// }
+if (localStorage.getItem("isLoggedIn") !== "true") {
+    // window.location.href = "login.html"; // Access block
+}
+</script>
+<div class="btns">
+    <button onclick="logout()">Logout (User)</button>
+    <button onclick="clearall()">clearall data</button>
+</div>
+    
+    <script src="abc.js"></script>
+</body>
+</html>
